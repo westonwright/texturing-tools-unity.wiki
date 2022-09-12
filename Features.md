@@ -6,7 +6,7 @@ While in *Transform Mode*, the object behaves as normal, and cannot be drawn on 
 
 While in *Drawing Mode* all transformation tools (translate, scale, rotate) are disabled, as is selecting other objects in the scene. This allows you to draw on the object unobstructed by clicking and dragging across its geometry.
 ## Channels
-Each *Drawing Surface* can have any number of channels that can be swapped. Channels are independent collections of layers with a set resolution and are applied to the correspondingly named texture channel in the object's material. For example, you could have one channel named _MainTex that will apply to the albedo of the object, and another channel named _EmissionMap that will apply to the emission of the object.
+Each *Drawing Surface* can have any number of channels that can be swapped between at will. Channels are independent collections of layers with a set resolution and are applied to the correspondingly named texture channel in the object's material. For example, you could have one channel named _MainTex that will apply to the albedo of the object, and another channel named _EmissionMap that will apply to the emission of the object.
 
 For most materials, the primary texture channel is named "_MainTex", so that is the default name of a new channel. 
 ## Layers
