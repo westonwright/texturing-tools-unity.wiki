@@ -33,4 +33,4 @@ If you press "Save Drawing As...", you can export your final drawing as a PNG to
 The UV view displays the currently selected Channel and the UV polygon data of the selected drawing surface. It can be drawn on directly, with the added benefit of displaying in RGB when the current channel might not on the object.
 
 # Drawing Settings
-
+Displays which tool is currently being used and any associated settings. There are currently two tools: Brush, and Eraser
