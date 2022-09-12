@@ -1,1 +1,36 @@
-lol
+# Drawing Surface
+The *Drawing Surface* is a script you can place on any object in a scene to enable texture editing on that object. The object **must** have a *Mesh Filter* and a *Mesh Collider*. The drawing surface has multiple features, explained below.
+
+## Transform/Drawing Mode
+While in *Transform Mode*, the object behaves as normal in the scene view, and cannot be drawn on from the scene view.
+
+While in *Drawing Mode* all transformation tools (translate, scale, rotate) are disabled, as is selecting other objects in the scene. This allows you to draw on the object unobstructed by clicking and dragging across its geometry.
+## Channels
+Each *Drawing Surface* can have any number of channels that can be swapped. Channels are independent collections of layers with a set resolution and are applied to the correspondingly named texture channel in the object's material. For example, you could have one channel named _MainTex that will apply to the albedo of the object, and another channel named _EmissionMap that will apply to the emission of the object.
+
+For most materials, the primary texture channel is named "_MainTex", so that is the default name of a new channel. 
+## Layers
+Layers are fairly self-explanatory, although it should be noted that (for now) they are listed in the opposite order you might expect! In the current release, they come in the form of Textures and Layers, although more may be added in the future.
+
+Layers have a standard set of controls. 
+
+The leftmost checkbox can enable or disable an individual layer temporarily. 
+
+The rightmost checkbox locks a layer, which prevents it from being drawn on.
+
+The arrows on the far left move a layer up or down in the list.
+
+The context-sensitive arrows to the right can add or remove a layer from a nearby folder.
+### Textures
+Textures are layers that store pixel data at the resolution defined by its channel. At least one texture layer is required to enable drawing.
+### Folders
+Folders can store other layers and folders for easy organization. A locked or hidden folder will do the same for all of its children.
+## Saving
+Your layer data is automatically saved when your unity project is saved.
+
+If you press "Save Drawing As...", you can export your final drawing as a PNG to a desired location.
+# UV View
+The UV view displays the currently selected Channel and the UV polygon data of the selected drawing surface. It can be drawn on directly, with the added benefit of displaying in RGB when the current channel might not on the object.
+
+# Drawing Settings
+
