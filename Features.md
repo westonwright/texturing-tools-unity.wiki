@@ -2,7 +2,7 @@
 The *Drawing Surface* is a script you can place on any object in a scene to enable texture editing on that object. The object **must** have a *Mesh Filter* and a *Mesh Collider*. The drawing surface has multiple features, explained below.
 
 ## Transform/Drawing Mode
-While in *Transform Mode*, the object behaves as normal in the scene view, and cannot be drawn on from the scene view.
+While in *Transform Mode*, the object behaves as normal, and cannot be drawn on from the scene view.
 
 While in *Drawing Mode* all transformation tools (translate, scale, rotate) are disabled, as is selecting other objects in the scene. This allows you to draw on the object unobstructed by clicking and dragging across its geometry.
 ## Channels
