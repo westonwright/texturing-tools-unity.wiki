@@ -1,8 +1,11 @@
 # Drawing Surface
 The *Drawing Surface* is a script you can place on any object in a scene to enable texture editing on that object. The object **must** have a *Mesh Filter* and a *Mesh Collider*. The drawing surface has multiple features, explained below.
 
+![Drawing Controls](https://user-images.githubusercontent.com/57042424/190006022-970ed731-9713-412d-98c4-c5ebc477f238.PNG)
+
 ## Transform/Drawing Mode
 While in *Transform Mode*, the object behaves as normal, and cannot be drawn on from the scene view.
+
 
 While in *Drawing Mode* all transformation tools (translate, scale, rotate) are disabled, as is selecting other objects in the scene. This allows you to draw on the object unobstructed by clicking and dragging across its geometry.
 ## Channels
@@ -14,13 +17,16 @@ Layers are fairly self-explanatory, although it should be noted that (for now) t
 
 Layers have a standard set of controls. 
 
-The leftmost checkbox can enable or disable an individual layer temporarily. 
+![Layer Controls](https://user-images.githubusercontent.com/57042424/190006928-e3828be4-de19-4a27-8aec-b288fb9b6087.png)
 
-The rightmost checkbox locks a layer, which prevents it from being drawn on.
+1. This checkbox enables or disables the layer temporarily. 
 
-The arrows on the far left move a layer up or down in the list.
+2. This checkbox locks a layer, which prevents it from being drawn on.
 
-The context-sensitive arrows to the right can add or remove a layer from a nearby folder.
+3. This arrow moves a layer up or down in the list.
+
+4. This context-sensitive arrow will move a layer in or out of a folder
+
 ### Textures
 Textures are layers that store pixel data at the resolution defined by its channel. At least one texture layer is required to enable drawing.
 ### Folders
